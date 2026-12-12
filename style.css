@@ -197,3 +197,12 @@ figcaption{font-weight:700;margin-top:8px}
 .sign{flex-direction:row;align-items:center;gap:14px}
 .sign img{width:64px;height:64px;border-radius:50%;object-fit:cover}
 .sign p{margin:0;display:flex;flex-direction:column}
+
+/* 3D configurator view */
+#cane3d{width:100%;height:min(72vh,640px);cursor:grab}
+#cane3d:active{cursor:grabbing}
+#cane3d canvas{display:block;width:100%;height:100%}
+.stage .drag{display:none;text-align:center;margin:0}
+.stage.is3d .drag{display:block}
+@media (max-width:860px){#cane3d{height:min(56vh,480px)}}
+.stage svg[hidden],#cane3d[hidden]{display:none}

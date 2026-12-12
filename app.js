@@ -15,6 +15,7 @@ const HANDLES = [
 const ACCS = [
   {id:'none',  tr:'Yok',             en:'None'},
   {id:'clip',  tr:'Askı klipsi',     en:'Hanger clip'},
+  {id:'holder',tr:'Tutucu klips',    en:'Holder clip'},
 ];
 const TIPS = [
   {id:'rubber', tr:'Klasik lastik', en:'Classic rubber'},
@@ -83,6 +84,7 @@ const EN = {
   'b.p':'Pick the handle, accessory and tip, choose their colours and enter your height. Your design is added to the pre-order form automatically.',
   'b.len':'Cane length','b.preset':'Ready-made looks','b.handle':'Handle','b.acc':'Middle accessory','b.tip':'Tip','b.shaft':'Body','b.height':'Your height',
   'b.hnote':'Length is estimated as half your height. The exact measure: standing straight in your shoes with your arms hanging loosely, the distance from your wrist crease to the floor. We confirm it with you before your order.',
+  'b.drag':'Drag to rotate',
   'b.use':'Pre-order this design','b.share':'Copy link',
   'nav.price':'Prices',
   'p.h':'Prices','p.p':'Buy your cane once, then change its handle, tip and accessory the way you change lenses in your glasses. All prices include VAT.',
@@ -233,7 +235,7 @@ function draw(){
       <ellipse cx="180" cy="951" rx="68" ry="11" fill="${td}"/><ellipse cx="180" cy="945" rx="64" ry="8" fill="${shade(tc,.12)}"/>`;
   }
   // accessory
-  if(S.acc==='clip'){
+  if(S.acc!=='none'){
     o += `<path d="M198 548H226Q240 548 240 562V598Q240 612 226 612Q214 612 214 600" fill="none" stroke="${shade(ac,-.12)}" stroke-width="9" stroke-linecap="round"/>
       <rect x="160" y="528" width="40" height="66" rx="11" fill="${ac}" ${ol}/><rect x="160" y="528" width="40" height="66" rx="11" fill="url(#shH)"/>
       <circle cx="192" cy="561" r="5" fill="${shade(ac,-.35)}"/>`;
@@ -275,6 +277,8 @@ function update(){
   $('#summary').textContent = txt;
   if(!designEdited) $('#f-design').value = txt;
   store.set('cfg',S);
+  window.fwState = {...S, len, hc:colorHex(S.hc), ac:colorHex(S.ac), tc:colorHex(S.tc)};
+  document.dispatchEvent(new CustomEvent('fw:cfg',{detail:window.fwState}));
 }
 const code = ()=> KEYS.map(k=>S[k]).join(',');
 $('#height').addEventListener('input',e=>{S.h=+e.target.value; update();});

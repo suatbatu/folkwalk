@@ -14,7 +14,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=3d1">
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.min.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
 </head>
 <body>
 
@@ -142,7 +143,9 @@
     <p class="lead narrow" data-i18n="b.p">Sapı, aksesuarı ve ucu seç, renklerini belirle, boyunu gir. Tasarımın ön-sipariş formuna kendiliğinden eklenir.</p>
     <div class="cfg">
       <div class="stage">
+        <div id="cane3d" hidden></div>
         <svg id="cane" viewBox="50 60 280 920" role="img" aria-label="Tasarladığın baston"></svg>
+        <p class="drag note" data-i18n="b.drag">Döndürmek için sürükle</p>
         <p class="len"><span data-i18n="b.len">Baston uzunluğu</span> <b id="lenOut">86 cm</b></p>
       </div>
       <div class="controls">
@@ -303,6 +306,7 @@
   </div>
 </footer>
 
-<script src="app.js"></script>
+<script src="app.js?v=3d1"></script>
+<script type="module" src="cane3d.js?v=3d1"></script>
 </body>
 </html>
