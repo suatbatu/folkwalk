@@ -123,12 +123,12 @@ const EN = {
   'ft.kvkk':'Privacy notice','ft.by':'Design: Batuhan Atabay',
 };
 const UI = {
-  tr:{title:'Folk Walk — Bastonun, senin tarzın', len:'Baston uzunluğu', copied:'Bağlantı kopyalandı', sending:'Gönderiliyor…',
+  tr:{title:'Folk Walk — Özgüvenle yürü, tarzınla yürü', len:'Baston uzunluğu', copied:'Bağlantı kopyalandı', sending:'Gönderiliyor…',
       ok:'Teşekkürler! Bekleme listesindesin. Gelişmeleri e-postayla paylaşacağız.',
       err:'Form şu anda gönderilemedi. Biraz sonra yeniden dener misin?', aria:'Tasarladığın baston', sw:'Switch to English', btn:'EN',
       sum:(s)=>`${s.handle} (${s.hc}) · ${s.acc} · ${s.tip} (${s.tc}) · ${s.shaft} · boy ${s.h} cm → yaklaşık ${s.len} cm · ${s.price}`,
       incl:'klasik lastik uç dahil', plus:'+'},
-  en:{title:'Folk Walk — Your cane, your style', len:'Cane length', copied:'Link copied', sending:'Sending…',
+  en:{title:'Folk Walk — Walk with confidence, walk with fashion', len:'Cane length', copied:'Link copied', sending:'Sending…',
       ok:'Thank you! You’re on the waitlist. We’ll share updates by email.',
       err:'The form couldn’t be sent right now. Could you try again shortly?', aria:'The cane you designed', sw:'Türkçeye geç', btn:'TR',
       sum:(s)=>`${s.handle} (${s.hc}) · ${s.acc} · ${s.tip} (${s.tc}) · ${s.shaft} · height ${s.h} cm → about ${s.len} cm · ${s.price}`,
