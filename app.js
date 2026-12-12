@@ -104,7 +104,7 @@ const EN = {
   'st.mh':'Our mission','st.m':'To turn the canes people need in daily life into a fashion and self-expression accessory, just like glasses. We believe everyone has the right to feel special, so we let you personalise your cane with different colours, accessories and interchangeable tips.',
   'st.vh':'Our vision','st.v':'To turn the cane from a necessity into a lifestyle and a way of expressing yourself, and to add colour to the lives of the people who use it.',
   'st.role':'Founder, industrial designer',
-  'st.a1':'Handle form sketches','st.a2':'3D printer printing prototype parts','st.a3':'Folk Walk parts on a bench: handles, tips and a body with a cap hanging from it',
+  'st.a1':'Handle form sketches','st.a2':'3D printer printing prototype parts','st.a3':'Red forearm-support handle leaning on a concrete wall',
   'o.h':'Save your place in the first run.',
   'o.p':'Folk Walk is currently a prototype. Join the waitlist and be the first to hear the delivery schedule; the first 300 pre-orders get the numbered founder kit at €99. This is a pre-order request: no payment is taken and you are under no obligation.',
   'o.t1':'No payment','o.t2':'Your measurement is confirmed with you before ordering','o.t3':'Leave the list at any time',
