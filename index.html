@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Folk Walk — Bastonun, senin tarzın</title>
+<meta name="claude:search" content="Folk Walk modüler baston markasının web sitesi. Ziyaretçi sap, orta aksesuar, uç ve renkleri seçerek kendi bastonunu tasarlar, boyuna göre uzunluğu görür ve ön-sipariş bekleme listesine katılır. Petrol mavisi, krem ve kiremit renkleri, ürün fotoğrafları ve çizilmiş baston konfigüratörü. Modular walking cane brand site with configurator and waitlist.">
+<meta name="description" content="Folk Walk: sapı, aksesuarı ve ucu değiştirilebilen, boyuna göre üretilen modüler baston. Gözlüğün gibi, seni anlatan bir aksesuar.">
+<meta property="og:title" content="Folk Walk — Bastonun, senin tarzın">
+<meta property="og:description" content="Sapı, aksesuarı ve ucu değiştirilebilen, boyuna göre üretilen modüler baston.">
+<meta property="og:image" content="img/og.jpg">
+<meta name="theme-color" content="#367B8F">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="#" aria-label="Folk Walk">
+    <svg viewBox="0 0 100 76" aria-hidden="true"><use href="#logo"/></svg><span>Folk Walk</span>
+  </a>
+  <nav class="nav" aria-label="Ana menü">
+    <a href="#sistem" data-i18n="nav.system">Sistem</a>
+    <a href="#tasarla" data-i18n="nav.build">Tasarla</a>
+    <a href="#fiyat" data-i18n="nav.price">Fiyatlar</a>
+    <a href="#hikaye" data-i18n="nav.story">Hikaye</a>
+    <a href="#sss" data-i18n="nav.faq">SSS</a>
+  </nav>
+  <button class="lang" id="lang" type="button" aria-label="Switch to English">EN</button>
+  <a class="btn small" href="#onsiparis" data-i18n="nav.cta">Ön-sipariş</a>
+</header>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="0 0 100 76"><rect width="100" height="76" rx="16" fill="currentColor"/><g fill="var(--logo-ink,#F4EFE9)"><path d="M14 24a10 10 0 0 1 10-10h20v11H26v8h14v10H26v19H14z"/><path d="M48 14h10v38h5V14h10v38h5V14h10v38a10 10 0 0 1-10 10H58a10 10 0 0 1-10-10z"/></g></symbol>
+</svg>
+
+<main>
+<section class="band hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <h1 data-i18n="hero.h">Özgüvenle yürü, tarzınla yürü.</h1>
+      <p class="lead" data-i18n="hero.p">Folk Walk; sapı, aksesuarı ve ucu değiştirilebilen, boyu sana göre kesilen modüler bir baston. Gözlüğün gibi: her gün yanında olan, seni anlatan bir aksesuar.</p>
+      <div class="row">
+        <a class="btn" href="#tasarla" data-i18n="hero.cta1">Kendi bastonunu tasarla</a>
+        <a class="btn ghost" href="#onsiparis" data-i18n="hero.cta2">Bekleme listesine katıl</a>
+      </div>
+      <ul class="ticks">
+        <li data-i18n="hero.t1">3 değiştirilebilir parça</li>
+        <li data-i18n="hero.t2">6 renk</li>
+        <li data-i18n="hero.t3">Boyuna özel uzunluk</li>
+      </ul>
+    </div>
+    <figure class="hero-pic">
+      <img src="img/flatlay-wall.jpg" width="933" height="1400" alt="Duvara yaslanmış Folk Walk baston; yanında kırmızı ön kol saplı, kiremit ve mavi uçlar ve krem lastik uç" data-i18n-alt="hero.alt">
+    </figure>
+  </div>
+</section>
+
+<section class="band why" id="neden">
+  <div class="wrap why-grid">
+    <div>
+      <h2 data-i18n="why.h">Baston bir tıbbi cihaz gibi hissettirmek zorunda değil.</h2>
+      <p data-i18n="why.p">Baston kullanan pek çok kişi, onu taşırken yetersizlik ya da utanç hissettiğini anlatıyor. Sebepleri belli: eczane raflarında satılması, tek tip gri görüntüsü ve üzerine yapışan "hasta" algısı. Oysa baston her gün, gün boyu yanımızda. Kıyafetimiz, gözlüğümüz, çantamız gibi bizi anlatabilir.</p>
+      <blockquote class="pull">
+        <p data-i18n="why.q">“Hayatımız boyunca kullandığımız bu ürün neden bir aksesuara dönüşmesin?”</p>
+        <cite data-i18n="why.qc">Kullanıcı görüşmesinden</cite>
+      </blockquote>
+    </div>
+    <div class="quotes">
+      <figure><img src="img/lifestyle.jpg" width="1400" height="933" alt="Duvar dibinde oturan bir genç; yanında kırmızı şapka asılı Folk Walk baston" data-i18n-alt="why.alt" loading="lazy"></figure>
+      <ul>
+        <li data-i18n="why.l1">“Ertesi gün sunumum var. Kıyafetimi nasıl seçiyorsam bastonumu da öyle seçebilmek isterim.”</li>
+        <li data-i18n="why.l2">“Kendim boyayıp süsledim ama boya da süsler de uzun dayanmadı.”</li>
+        <li data-i18n="why.l3">“Göze güzel görünen bastonlar çok pahalı.”</li>
+      </ul>
+      <p class="note" data-i18n="why.src">Tasarım sürecindeki kullanıcı araştırmasından alıntılar.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band system" id="sistem">
+  <div class="wrap">
+    <h2 data-i18n="sys.h">Bir gövde, sonsuz kombin.</h2>
+    <p class="lead narrow" data-i18n="sys.p">Folk Walk dört parçadan oluşur. Hafif alüminyum gövde senin boyuna göre kesilir; sap ve uç tek tuşla, alet gerektirmeden değişir; orta aksesuar gövdeye kelepçeyle takılır.</p>
+    <div class="parts">
+      <article>
+        <img src="img/render-handle.jpg" width="701" height="701" alt="Petrol mavisi P-tipi sap" data-i18n-alt="sys.a1" loading="lazy">
+        <h3 data-i18n="sys.h1">Sap</h3>
+        <p data-i18n="sys.p1">P-tipi ergonomi: el kemiklerinin doğal duruşuna göre şekillenir. Silikon kaplama soğukta üşütmez, sıcakta terletmez. İstersen ön kol destekli sap.</p>
+      </article>
+      <article>
+        <img src="img/render-clip-close.jpg" width="1080" height="1080" alt="Gövdeye takılı kiremit rengi askı klipsi" data-i18n-alt="sys.a2" loading="lazy">
+        <h3 data-i18n="sys.h2">Orta aksesuar</h3>
+        <p data-i18n="sys.p2">Gövdeye klipsle takılır. Şapkanı, çantanı ya da sevdiğin bir objeyi taşır. Bastonun kişisel dokunuşu burada.</p>
+      </article>
+      <article>
+        <img src="img/render-tip-close.jpg" width="1080" height="1080" alt="Yeşil üç ayaklı baston ucu" data-i18n-alt="sys.a3" loading="lazy">
+        <h3 data-i18n="sys.h3">Uç</h3>
+        <p data-i18n="sys.p3">Gündelik kullanım için klasik lastik uç, ekstra denge için üç ayaklı uç, toprak ve çim gibi yumuşak zeminde batmayan dairesel taban.</p>
+      </article>
+      <article>
+        <img src="img/exploded.jpg" width="551" height="493" alt="Bastonun patlatılmış görünüşü: silikon kapak, mıknatıslar, silikon sap, somun, pullar, metal yuva, alüminyum gövde" data-i18n-alt="sys.a4" loading="lazy">
+        <h3 data-i18n="sys.h4">Gövde</h3>
+        <p data-i18n="sys.p4">Alüminyum boru: hafif ama sağlam. Sap ve uç, koltuk değneklerindeki gibi yaylı bir tuşla boruya kilitlenir; çekince çıkmaz, dönmez. Değiştirmek için tuşa basman yeterli.</p>
+      </article>
+    </div>
+    <div class="figures">
+      <div><b>30–40 mm</b><span data-i18n="sys.f1">kavrama çapı; 24 katılımcılı bir ergonomi çalışmasında en konforlu bulunan aralık</span></div>
+      <div><b data-i18n="sys.f2b">P-tipi</b><span data-i18n="sys.f2">yaygın S-tipi saplara göre bileği ve eli daha doğal açıda tutan sap formu</span></div>
+      <div><b data-i18n="sys.f3b">Gün boyu</b><span data-i18n="sys.f3">50 kişilik bir baston deneyinde kullanıcılar gün içinde bastonlarından neredeyse hiç ayrılmadı</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band uses" id="kullanim">
+  <div class="wrap">
+    <h2 data-i18n="u.h">Her güne, her zemine.</h2>
+    <p class="lead narrow" data-i18n="u.p">Sapı, ucu ve aksesuarı günün planına göre seç. Fotoğraflar 3D baskı prototipten.</p>
+    <div class="ugrid">
+      <figure><img src="img/use-arm.jpg" alt="Ön kol destekli sapla yürüyen kişinin eli ve sapı" data-i18n-alt="u1.a" loading="lazy"><figcaption data-i18n="u1">Kol desteği</figcaption></figure>
+      <figure><img src="img/use-casual.jpg" alt="Mavi P-tipi sapı kavrayan el" data-i18n-alt="u2.a" loading="lazy"><figcaption data-i18n="u2">Gündelik sap</figcaption></figure>
+      <figure><img src="img/use-soft.jpg" alt="Çimde duran dairesel taban" data-i18n-alt="u3.a" loading="lazy"><figcaption data-i18n="u3">Yumuşak zemin</figcaption></figure>
+      <figure><img src="img/use-stable.jpg" alt="Ahşap zeminde kiremit rengi üç ayaklı uç" data-i18n-alt="u4.a" loading="lazy"><figcaption data-i18n="u4">Ekstra denge</figcaption></figure>
+      <figure><img src="img/use-speed.jpg" alt="Asfaltta mavi dişli uç ve spor ayakkabı" data-i18n-alt="u5.a" loading="lazy"><figcaption data-i18n="u5">Hız ve hareket</figcaption></figure>
+    </div>
+    <h3 data-i18n="u.fh">Küçük ama işe yarar</h3>
+    <div class="fgrid">
+      <figure><img src="img/fn-opener.jpg" alt="Sapın parçasıyla şişe açılırken" data-i18n-alt="f1.a" loading="lazy"><figcaption data-i18n="f1">Şişe açacağı</figcaption></figure>
+      <figure><img src="img/fn-hand2.jpg" alt="Gözlüğünü ve şapkasını bastonun klipsine asmış bir genç" data-i18n-alt="f2.a" loading="lazy"><figcaption data-i18n="f2">Ekstra bir el</figcaption></figure>
+      <figure><img src="img/fn-stand.jpg" alt="Duvara yaslanmadan duran kırmızı saplı baston" data-i18n-alt="f3.a" loading="lazy"><figcaption data-i18n="f3">Kendi başına durur</figcaption></figure>
+      <figure><img src="img/fn-speed.jpg" alt="Yürürken yere basan mavi uç" data-i18n-alt="f4.a" loading="lazy"><figcaption data-i18n="f4">Hızlan</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band build" id="tasarla">
+  <div class="wrap">
+    <h2 data-i18n="b.h">Kendi bastonunu tasarla.</h2>
+    <p class="lead narrow" data-i18n="b.p">Sapı, aksesuarı ve ucu seç, renklerini belirle, boyunu gir. Tasarımın ön-sipariş formuna kendiliğinden eklenir.</p>
+    <div class="cfg">
+      <div class="stage">
+        <svg id="cane" viewBox="50 60 280 920" role="img" aria-label="Tasarladığın baston"></svg>
+        <p class="len"><span data-i18n="b.len">Baston uzunluğu</span> <b id="lenOut">86 cm</b></p>
+      </div>
+      <div class="controls">
+        <fieldset>
+          <legend data-i18n="b.preset">Hazır kombinler</legend>
+          <div class="chips" id="presets"></div>
+        </fieldset>
+        <fieldset>
+          <legend data-i18n="b.handle">Sap</legend>
+          <div class="seg" id="handleType"></div>
+          <div class="sw" id="handleColor"></div>
+        </fieldset>
+        <fieldset>
+          <legend data-i18n="b.acc">Orta aksesuar</legend>
+          <div class="seg" id="accType"></div>
+          <div class="sw" id="accColor"></div>
+        </fieldset>
+        <fieldset>
+          <legend data-i18n="b.tip">Uç</legend>
+          <div class="seg" id="tipType"></div>
+          <div class="sw" id="tipColor"></div>
+        </fieldset>
+        <fieldset>
+          <legend data-i18n="b.shaft">Gövde</legend>
+          <div class="seg" id="shaft"></div>
+        </fieldset>
+        <fieldset>
+          <legend><label for="height" data-i18n="b.height">Boyun</label> <output id="heightOut" for="height">172 cm</output></legend>
+          <input type="range" id="height" min="140" max="210" step="1" value="172">
+          <p class="note" data-i18n="b.hnote">Uzunluk boyunun yarısı alınarak yaklaşık hesaplanır. Kesin ölçü: ayakkabıyla dik dururken, kolun serbestçe sarkarken bilek kıvrımından yere olan mesafe. Sipariş öncesinde bu ölçüyü seninle birlikte doğrularız.</p>
+        </fieldset>
+        <div class="summary">
+          <p class="pr"><span data-i18n="b.price">Fiyat</span> <b id="price">3.990 TL</b></p>
+          <p class="note" id="priceNote"></p>
+          <p class="note" id="founder"><span data-i18n="b.founder">İlk 300 ön-siparişe Başlangıç seti</span> <b data-price="founder">3.490 TL</b></p>
+          <p id="summary"></p>
+          <div class="row">
+            <a class="btn" href="#onsiparis" id="useDesign" data-i18n="b.use">Bu tasarımla ön-sipariş ver</a>
+            <button class="btn ghost" type="button" id="share" data-i18n="b.share">Bağlantıyı kopyala</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band how">
+  <div class="wrap">
+    <h2 data-i18n="how.h">Nasıl çalışır?</h2>
+    <ol class="steps">
+      <li><b data-i18n="how.s1">Tasarla</b><span data-i18n="how.p1">Sapını, aksesuarını, ucunu ve renklerini seç.</span></li>
+      <li><b data-i18n="how.s2">Ölç</b><span data-i18n="how.p2">Bilek–yer ölçünü gönder; gerekirse birlikte ölçelim.</span></li>
+      <li><b data-i18n="how.s3">Üretelim</b><span data-i18n="how.p3">Gövde senin boyuna kesilir, parçaların seçtiğin renklerde hazırlanır.</span></li>
+      <li><b data-i18n="how.s4">Değiştir</b><span data-i18n="how.p4">Günün planına göre sapı, aksesuarı ya da ucu saniyeler içinde değiştir.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band prices" id="fiyat">
+  <div class="wrap">
+    <h2 data-i18n="p.h">Fiyatlar</h2>
+    <p class="lead narrow" data-i18n="p.p">Bastonunu bir kez al; sonra sapını, ucunu ve aksesuarını gözlük camı değiştirir gibi değiştir. Tüm fiyatlara KDV dahildir.</p>
+    <div class="sets">
+      <article><h3 data-i18n="p.s1">Başlangıç seti</h3><b class="price" data-price="setP">3.990 TL</b><p data-i18n="p.s1p">Boyuna kesilmiş gövde, P-tipi sap, klasik lastik uç, orta aksesuar klipsi ve renkli sap kapağı.</p></article>
+      <article><h3 data-i18n="p.s2">Ön kol destekli set</h3><b class="price" data-price="setF">4.990 TL</b><p data-i18n="p.s2p">Başlangıç setinin P-tipi sap yerine ön kol destekli sapla gelen hâli.</p></article>
+      <article class="founder"><h3 data-i18n="p.s3">Kurucu seti</h3><b class="price" data-price="founder">3.490 TL</b><p data-i18n="p.s3p">İlk 300 ön-siparişe özel, numaralı Başlangıç seti. Ödeme şimdi alınmaz; üretim başladığında sana yazarız.</p><a class="btn" href="#onsiparis" data-i18n="nav.cta">Ön-sipariş</a></article>
+    </div>
+    <h3 data-i18n="p.parts">Ayrı parçalar</h3>
+    <ul class="plist">
+      <li><span data-i18n="p.r1">P-tipi sap (kapak dahil)</span><b data-price="handleP">1.190 TL</b></li>
+      <li><span data-i18n="p.r2">Ön kol destekli sap</span><b data-price="handleF">2.490 TL</b></li>
+      <li><span data-i18n="p.r3">Klasik lastik uç</span><b data-price="tipRubber">449 TL</b></li>
+      <li><span data-i18n="p.r4">Üç ayaklı uç</span><b data-price="tipQuad">990 TL</b></li>
+      <li><span data-i18n="p.r5">Dairesel taban</span><b data-price="tipDisc">890 TL</b></li>
+      <li><span data-i18n="p.r6">Uç paketi (klasik + üç ayaklı + dairesel)</span><b data-price="tipPack">1.990 TL</b></li>
+      <li><span data-i18n="p.r7">Orta aksesuar klipsi</span><b data-price="clip">449 TL</b></li>
+      <li><span data-i18n="p.r8">Renkli sap kapağı</span><b data-price="cap">199 TL</b></li>
+      <li><span data-i18n="p.r9">Yeni boy için yeni gövde</span><b data-price="shaft">1.190 TL</b></li>
+    </ul>
+    <p class="note" data-i18n="p.note">Boyuna göre kesim tüm setlere dahildir; ilk 30 gün içinde bir kez ücretsiz yeniden kesim yapılır. Ayrı parça satışları ilk üretimle birlikte açılacak.</p>
+  </div>
+</section>
+
+<section class="band story" id="hikaye">
+  <div class="wrap story-grid">
+    <div>
+      <h2 data-i18n="st.h">Bir bitirme projesinden doğdu.</h2>
+      <p data-i18n="st.p1">Folk Walk, endüstriyel tasarımcı Batuhan Atabay'ın İstanbul Bilgi Üniversitesi Endüstriyel Tasarım bölümündeki bitirme projesi (ID 402, 2024 Bahar) olarak başladı. Kullanıcı görüşmeleri, ergonomi araştırmaları, onlarca eskiz ve 3D baskı prototiple bugünkü sisteme ulaştı. Şimdi bu prototipi, gerçekten kullanılabilecek bir ürüne dönüştürüyoruz.</p>
+      <h3 data-i18n="st.mh">Misyonumuz</h3>
+      <p data-i18n="st.m">İnsanların günlük hayatta ihtiyaç duyduğu bastonları, tıpkı gözlükler gibi bir moda ve kişisel ifade aksesuarına dönüştürmek. Herkesin kendini özel hissetmeye hakkı olduğuna inanıyoruz; bu yüzden bastonları farklı renkler, aksesuarlar ve değiştirilebilir uçlarla kişiselleştirme imkânı sunuyoruz.</p>
+      <h3 data-i18n="st.vh">Vizyonumuz</h3>
+      <p data-i18n="st.v">Bastonu bir zorunluluk olmaktan çıkarıp bir yaşam tarzına ve kendini ifade etme aracına dönüştürmek; kullananların hayatına renk katmak.</p>
+      <div class="sign"><img src="img/founder.jpg" width="396" height="400" alt="Batuhan Atabay" loading="lazy"><p><b>Batuhan Atabay</b><span data-i18n="st.role">Kurucu, endüstriyel tasarımcı</span></p></div>
+    </div>
+    <div class="gallery">
+      <img src="img/sketch-2.jpg" width="1151" height="833" alt="Sap formu eskizleri" data-i18n-alt="st.a1" loading="lazy">
+      <img src="img/print-1.jpg" width="787" height="1400" alt="Prototip parçalarını basan 3D yazıcı" data-i18n-alt="st.a2" loading="lazy">
+      <img src="img/flatlay-bench.jpg" width="1400" height="934" alt="Bankın üzerinde Folk Walk parçaları: saplar, uçlar ve şapka asılı gövde" data-i18n-alt="st.a3" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="band order" id="onsiparis">
+  <div class="wrap order-grid">
+    <div>
+      <h2 data-i18n="o.h">İlk üretime yerini ayırt.</h2>
+      <p data-i18n="o.p">Folk Walk şu anda prototip aşamasında. Bekleme listesine katıl, teslim takvimini ilk sen öğren; ilk 300 ön-sipariş numaralı Kurucu setini 3.490 TL'ye alır. Bu bir ön-sipariş talebidir: ödeme alınmaz, hiçbir yükümlülük doğurmaz.</p>
+      <ul class="ticks light">
+        <li data-i18n="o.t1">Ödeme yok</li>
+        <li data-i18n="o.t2">Ölçün sipariş öncesinde birlikte doğrulanır</li>
+        <li data-i18n="o.t3">Dilediğin zaman listeden çıkabilirsin</li>
+      </ul>
+    </div>
+    <form id="form" name="onsiparis" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/tesekkurler.html">
+      <input type="hidden" name="form-name" value="onsiparis">
+      <input type="hidden" name="dil" id="f-lang" value="tr">
+      <p hidden><label>Bot <input name="bot-field"></label></p>
+      <div class="two">
+        <p><label for="f-name" data-i18n="o.name">Ad soyad</label><input id="f-name" name="ad" autocomplete="name" required></p>
+        <p><label for="f-email" data-i18n="o.email">E-posta</label><input id="f-email" name="eposta" type="email" autocomplete="email" required></p>
+        <p><label for="f-phone" data-i18n="o.phone">Telefon (isteğe bağlı)</label><input id="f-phone" name="telefon" type="tel" autocomplete="tel"></p>
+        <p><label for="f-city" data-i18n="o.city">Şehir / ülke</label><input id="f-city" name="sehir" autocomplete="address-level2"></p>
+        <p><label for="f-height" data-i18n="o.height">Boy (cm)</label><input id="f-height" name="boy" type="number" min="120" max="230" inputmode="numeric"></p>
+        <p><label for="f-wrist" data-i18n="o.wrist">Bilek–yer ölçüsü (cm, biliyorsan)</label><input id="f-wrist" name="bilek_yer" type="number" min="50" max="120" step="0.5" inputmode="decimal"></p>
+      </div>
+      <p><label for="f-design" data-i18n="o.design">Tasarımın</label><textarea id="f-design" name="tasarim" rows="3"></textarea></p>
+      <p><label for="f-note" data-i18n="o.note">Eklemek istediğin bir şey var mı?</label><textarea id="f-note" name="not" rows="3" data-i18n-ph="o.noteph" placeholder="Kullanım alışkanlığın, ihtiyacın, merak ettiklerin…"></textarea></p>
+      <p class="check"><input type="checkbox" id="f-kvkk" name="kvkk_onay" value="evet" required><label for="f-kvkk"><span data-i18n="o.kvkk1">Kişisel verilerimin bekleme listesi kapsamında işlenmesine ilişkin</span> <a href="kvkk.html" target="_blank" data-i18n="o.kvkk2">aydınlatma metnini</a> <span data-i18n="o.kvkk3">okudum.</span></label></p>
+      <p class="check"><input type="checkbox" id="f-news" name="haber_izni" value="evet"><label for="f-news" data-i18n="o.news">Yeni renkler ve koleksiyonlarla ilgili e-posta almak istiyorum.</label></p>
+      <button class="btn" type="submit" id="send" data-i18n="o.send">Bekleme listesine katıl</button>
+      <p class="msg" id="msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<section class="band faq" id="sss">
+  <div class="wrap narrow">
+    <h2 data-i18n="f.h">Sık sorulanlar</h2>
+    <details><summary data-i18n="f.q1">Fiyatı ne kadar?</summary><p data-i18n="f.a1">Başlangıç seti 3.990 TL, ön kol destekli set 4.990 TL; fiyatlara KDV dahildir. İlk 300 ön-siparişe numaralı Kurucu seti 3.490 TL. Ayrı parçaların fiyatları yukarıdaki listede.</p></details>
+    <details><summary data-i18n="f.q2">Ne zaman teslim edilecek?</summary><p data-i18n="f.a2">Ürün şu anda prototip aşamasında. Seri üretim öncesi testler tamamlandığında üretim takvimini bekleme listesine e-postayla duyuracağız.</p></details>
+    <details><summary data-i18n="f.q3">Ölçümü nasıl alırım?</summary><p data-i18n="f.a3">Her gün giydiğin ayakkabılarla dik dur, kolların serbestçe yanlarında sarksın. Bilek kıvrımından yere olan mesafeyi bir yardımcıyla ölç. Emin değilsen boyunu yazman yeterli; sipariş öncesinde birlikte netleştiririz.</p></details>
+    <details><summary data-i18n="f.q4">Parçaları sonradan ayrı ayrı alabilir miyim?</summary><p data-i18n="f.a4">Sistem bunun için tasarlandı: sap, orta aksesuar ve uç gövdeden bağımsız olarak değiştirilebilir. Ayrı parça satışlarını ilk üretimle birlikte açmayı planlıyoruz.</p></details>
+    <details><summary data-i18n="f.q5">Güvenli mi?</summary><p data-i18n="f.a5">Güvenlik, kullanıcı görüşmelerinde de en çok vurgulanan konu ve önceliğimiz. Sap ve uç gövdeye yaylı tuşla kilitlenir; bastonun yükünü mıknatıs taşımaz. Gövde ve bağlantılar, seri üretimden önce yük, yorulma ve kaymazlık testlerinden geçirilecek.</p></details>
+    <details><summary data-i18n="f.q6">Doktorumun önerdiği bastonun yerine kullanabilir miyim?</summary><p data-i18n="f.a6">Folk Walk tek noktadan destek veren bir yürüme bastonudur. Hangi destek tipine ihtiyacın olduğuna doktorun ya da fizyoterapistin karar vermeli; tasarımını onlarla da paylaşabilirsin.</p></details>
+  </div>
+</section>
+</main>
+
+<footer class="band foot">
+  <div class="wrap foot-grid">
+    <a class="brand" href="#"><svg viewBox="0 0 100 76" aria-hidden="true"><use href="#logo"/></svg><span>Folk Walk</span></a>
+    <nav aria-label="Alt menü">
+      <a href="#tasarla" data-i18n="nav.build">Tasarla</a>
+      <a href="#onsiparis" data-i18n="nav.cta">Ön-sipariş</a>
+      <a href="kvkk.html" data-i18n="ft.kvkk">KVKK aydınlatma metni</a>
+    </nav>
+    <p>© 2026 Folk Walk · <span data-i18n="ft.by">Tasarım: Batuhan Atabay</span></p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
